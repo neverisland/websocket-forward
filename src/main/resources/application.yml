@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: websocket-forward
+
+websocket:
+  forward:
+    forward-server-config:
+      web-socket-path: wss://api.tenclass.net/xiaozhi/v1/
+      headers:
+        - name: Authorization
+          value: Bearer test-token
+        - name: Protocol-Version
+          value: '1'
+        - name: Device-Id
+          value: 10:20:ba:75:2a:ec
+        - name: Client-Id
+          value: ''
+    transcoding-opus-config:
+      enable-transcoding-opus: true

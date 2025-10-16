@@ -1,0 +1,105 @@
+{
+  "groups": [
+    {
+      "name": "websocket.forward",
+      "type": "cn.yang.websocket.forward.config.properties.WebSocketForwardProperties",
+      "sourceType": "cn.yang.websocket.forward.config.properties.WebSocketForwardProperties"
+    },
+    {
+      "name": "websocket.forward.forward-server-config",
+      "type": "cn.yang.websocket.forward.config.properties.WebSocketForwardProperties$ForwardServerConfig",
+      "sourceType": "cn.yang.websocket.forward.config.properties.WebSocketForwardProperties",
+      "sourceMethod": "getForwardServerConfig()"
+    },
+    {
+      "name": "websocket.forward.local-server-config",
+      "type": "cn.yang.websocket.forward.config.properties.WebSocketForwardProperties$LocalServerConfigProperties",
+      "sourceType": "cn.yang.websocket.forward.config.properties.WebSocketForwardProperties",
+      "sourceMethod": "getLocalServerConfig()"
+    },
+    {
+      "name": "websocket.forward.transcoding-opus-config",
+      "type": "cn.yang.websocket.forward.config.properties.WebSocketForwardProperties$TranscodingOpusConfigProperties",
+      "sourceType": "cn.yang.websocket.forward.config.properties.WebSocketForwardProperties",
+      "sourceMethod": "getTranscodingOpusConfig()"
+    }
+  ],
+  "properties": [
+    {
+      "name": "websocket.forward.forward-server-config.headers",
+      "type": "java.util.List<cn.yang.websocket.forward.config.properties.WebSocketForwardProperties$HeaderConfig>",
+      "description": "转发请求头",
+      "sourceType": "cn.yang.websocket.forward.config.properties.WebSocketForwardProperties$ForwardServerConfig"
+    },
+    {
+      "name": "websocket.forward.forward-server-config.web-socket-path",
+      "type": "java.lang.String",
+      "description": "转发 → 服务端 WebSocket 路径",
+      "sourceType": "cn.yang.websocket.forward.config.properties.WebSocketForwardProperties$ForwardServerConfig"
+    },
+    {
+      "name": "websocket.forward.local-server-config.server-port",
+      "type": "java.lang.Integer",
+      "description": "websocket服务端启动端口",
+      "sourceType": "cn.yang.websocket.forward.config.properties.WebSocketForwardProperties$LocalServerConfigProperties"
+    },
+    {
+      "name": "websocket.forward.local-server-config.websocket-path",
+      "type": "java.lang.String",
+      "description": "websocket服务端启动路径",
+      "sourceType": "cn.yang.websocket.forward.config.properties.WebSocketForwardProperties$LocalServerConfigProperties"
+    },
+    {
+      "name": "websocket.forward.max-frame-size",
+      "type": "java.lang.Integer",
+      "description": "最大帧大小",
+      "sourceType": "cn.yang.websocket.forward.config.properties.WebSocketForwardProperties"
+    },
+    {
+      "name": "websocket.forward.transcoding-opus-config.decode-channels",
+      "type": "java.lang.Integer",
+      "description": "解码 Opus 声道数 (1=单声道, 2=立体声)",
+      "sourceType": "cn.yang.websocket.forward.config.properties.WebSocketForwardProperties$TranscodingOpusConfigProperties"
+    },
+    {
+      "name": "websocket.forward.transcoding-opus-config.decode-frame-duration-ms",
+      "type": "java.lang.Integer",
+      "description": "解码 Opus 每帧时长 (ms)，常见 20ms\/40ms\/60ms",
+      "sourceType": "cn.yang.websocket.forward.config.properties.WebSocketForwardProperties$TranscodingOpusConfigProperties"
+    },
+    {
+      "name": "websocket.forward.transcoding-opus-config.decode-sample-rate",
+      "type": "java.lang.Integer",
+      "description": "解码 Opus 转码采样率 (例如 48000)",
+      "sourceType": "cn.yang.websocket.forward.config.properties.WebSocketForwardProperties$TranscodingOpusConfigProperties"
+    },
+    {
+      "name": "websocket.forward.transcoding-opus-config.enable-transcoding-opus",
+      "type": "java.lang.Boolean",
+      "description": "是否开启 Opus 转码",
+      "sourceType": "cn.yang.websocket.forward.config.properties.WebSocketForwardProperties$TranscodingOpusConfigProperties"
+    },
+    {
+      "name": "websocket.forward.transcoding-opus-config.encode-channels",
+      "type": "java.lang.Integer",
+      "description": "加码 Opus 声道数 (1=单声道, 2=立体声)",
+      "sourceType": "cn.yang.websocket.forward.config.properties.WebSocketForwardProperties$TranscodingOpusConfigProperties"
+    },
+    {
+      "name": "websocket.forward.transcoding-opus-config.encode-frame-duration-ms",
+      "type": "java.lang.Integer",
+      "description": "加码 Opus 每帧时长 (ms)，常见 20ms\/40ms\/60ms",
+      "sourceType": "cn.yang.websocket.forward.config.properties.WebSocketForwardProperties$TranscodingOpusConfigProperties"
+    },
+    {
+      "name": "websocket.forward.transcoding-opus-config.encode-sample-rate",
+      "type": "java.lang.Integer",
+      "description": "加码 Opus 转码采样率 (例如 48000)",
+      "sourceType": "cn.yang.websocket.forward.config.properties.WebSocketForwardProperties$TranscodingOpusConfigProperties"
+    }
+  ],
+  "hints": [],
+  "ignored": {
+    "properties": []
+  }
+}
